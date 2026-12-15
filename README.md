@@ -31,8 +31,8 @@
 
 ## 5. Google Sheets загвар
 `Research_Topic_Portal_Template.xlsx` файлын `Applications` sheet-ийг Form-ийн хариултын Sheet-тэй шууд орлуулахгүй. Google Form өөрийн response sheet үүсгэнэ. Энэ загварыг тусдаа багшийн хяналт, сэдвийн каталог, тайлангийн загвар болгон Google Drive-д upload хийж ашиглана.
-2. GitHub Pages deployment test.
-3. Commit changes
+GitHub Pages deployment test.
+Commit changes
 
 ## 6. Нууцлал
 - Оюутны хариултын Google Sheet-ийг нийтэд share хийхгүй.
