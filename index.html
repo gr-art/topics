@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Бакалавр болон магистрын төгсөлтийн ажлын судалгааны сэдвийн каталог">
+<title>Судалгааны сэдэв сонголт</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow"></div>
+    <h1>Төгсөлтийн ажлын<br><span>судалгааны сэдвүүд</span></h1>
+    <p>Судалгааны чиглэлээ сонгож, сэдвийн мэдээлэлтэй танилцаад хүсэлтээ илгээнэ үү.</p>
+    <div class="stats"><div><b id="topicCount">64</b><small>Сэдэв</small></div><div><b id="areaCount">8</b><small>Чиглэл</small></div><div><b>BA / MA</b><small>Түвшин</small></div></div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="toolbar">
+    <input id="search" type="search" placeholder="Сэдэв, технологиор хайх..." aria-label="Хайх">
+    <select id="areaFilter" aria-label="Чиглэлээр шүүх"><option value="">Бүх чиглэл</option></select>
+    <select id="levelFilter" aria-label="Түвшнээр шүүх"><option value="">Бүх түвшин</option><option>Бакалавр</option><option>Магистр</option></select>
+  </section>
+  <div class="resultline"><span id="resultCount">64 сэдэв</span><span>Сэдэв дээр дарж дэлгэрэнгүй үзнэ үү</span></div>
+  <section id="topics" class="grid" aria-live="polite"></section>
+  <section class="apply-banner">
+    <div><h2>Сэдвээ сонгосон уу?</h2><p>Оюутны мэдээлэл болон сонгосон сэдвийн хүсэлтээ илгээнэ үү.</p></div>
+    <a class="button" id="applyAll" href="#" target="_blank" rel="noopener">Хүсэлт илгээх ↗</a>
+  </section>
+</main>
+<footer><div class="wrap">Судалгааны сэдэв сонголтын портал · Холбоо барих: сургалтын алба</div></footer>
+<dialog id="detail">
+  <button class="close" id="close" aria-label="Хаах">×</button>
+  <div id="detailContent"></div>
+</dialog>
+<script src="app.js"></script>
+</body></html>

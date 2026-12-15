@@ -1,0 +1,642 @@
+[
+  {
+    "id": 1,
+    "area": "Generative AI & Image Generation",
+    "title": "Монгол уламжлалт хээг текстэн prompt-оос үүсгэх",
+    "technology": "Stable Diffusion, LoRA",
+    "description": "Монгол хээ угалзын жишээ цуглуулж, текстэн тайлбараас шинэ дүрслэл үүсгэх аргыг туршина.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 2,
+    "area": "Generative AI & Image Generation",
+    "title": "Монгол уламжлалт хээний геометр бүтэц, давталтыг AI-аар үүсгэх",
+    "technology": "Diffusion, OpenCV",
+    "description": "Хээний үндсэн хэлбэр, симметр, давталтын шинжийг судалж генератив загвар туршина.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 3,
+    "area": "Generative AI & Image Generation",
+    "title": "Монгол хувцасны өнгө, загварыг AI ашиглан өөрчлөх",
+    "technology": "Image-to-Image, LoRA",
+    "description": "Эх зургийн үндсэн бүтцийг хадгалан өнгө болон хувцасны хэв маягийг өөрчлөх туршилт хийнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 4,
+    "area": "Generative AI & Image Generation",
+    "title": "Түүхэн гэрэл зургийн гэмтсэн хэсгийг сэргээх",
+    "technology": "Inpainting, LaMa",
+    "description": "Гэмтсэн хэсгийг нөхөн сэргээх аргуудыг харьцуулж, үр дүнг үнэлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 5,
+    "area": "Generative AI & Image Generation",
+    "title": "Хар цагаан түүхэн зургийг өнгөт болгох",
+    "technology": "Colorization, CNN",
+    "description": "Өнгө сэргээх загваруудыг туршиж, бодит байдал ба дүрслэлийн чанарыг үнэлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 6,
+    "area": "Generative AI & Image Generation",
+    "title": "Хуучин зургийн бүдэгрэл, шуугианыг багасгах",
+    "technology": "Image Restoration, GAN",
+    "description": "Зургийн чанар сайжруулах аргуудыг харьцуулан судална.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 7,
+    "area": "3D Vision & Spatial Computing",
+    "title": "Нэг зургаас 3D объект үүсгэх аргуудын судалгаа",
+    "technology": "Single-image 3D, NeRF",
+    "description": "Нэг зурагт тулгуурлан 3D хэлбэр сэргээх боломж, хязгаарлалтыг туршина.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 8,
+    "area": "3D Vision & Spatial Computing",
+    "title": "Олон өнцгийн зургаас 3D объект сэргээх",
+    "technology": "Photogrammetry, COLMAP",
+    "description": "Олон зураг ашиглан 3D бүтэц сэргээх ажлын урсгал боловсруулна.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 9,
+    "area": "3D Vision & Spatial Computing",
+    "title": "Видеоноос 3D орон зайн дүрслэл үүсгэх",
+    "technology": "3D Gaussian Splatting",
+    "description": "Видео бичлэгээс 3D орчны дүрслэл гаргах технологийг судална.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 10,
+    "area": "3D Vision & Spatial Computing",
+    "title": "3D сэргээн байгуулалтад keyframe автоматаар сонгох",
+    "technology": "OpenCV, SfM",
+    "description": "Видео кадруудаас мэдээлэл ихтэй гол кадруудыг сонгох аргыг боловсруулна.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 11,
+    "area": "3D Vision & Spatial Computing",
+    "title": "Blender Python API ашиглан процедурын 3D объект үүсгэх",
+    "technology": "Blender Python API",
+    "description": "Параметр өөрчлөхөд автоматаар шинэчлэгдэх 3D объектын генератор хийнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 12,
+    "area": "3D Vision & Spatial Computing",
+    "title": "Дүрэмд суурилсан 3D барилгын загвар үүсгэх",
+    "technology": "Geometry Nodes, Procedural Modeling",
+    "description": "Геометрийн дүрэм, параметрт тулгуурлан барилгын загвар үүсгэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 13,
+    "area": "Computer Vision",
+    "title": "Монгол үндэсний хувцсыг автоматаар таних",
+    "technology": "YOLO",
+    "description": "Монгол хувцасны зурагт объект илрүүлэлт хийж, загварын гүйцэтгэлийг үнэлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 14,
+    "area": "Computer Vision",
+    "title": "Монгол эд өлгийн зүйлсийг дүрсээр ангилах",
+    "technology": "CNN, Transfer Learning",
+    "description": "Эд өлгийн зургийн өгөгдөл ашиглан ангиллын загвар бүтээнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 15,
+    "area": "Computer Vision",
+    "title": "Зураг дахь объектуудыг автоматаар илрүүлэх",
+    "technology": "YOLO, Object Detection",
+    "description": "Объект илрүүлэх загвар сургаж, Precision, Recall, mAP үзүүлэлтээр үнэлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 16,
+    "area": "Computer Vision",
+    "title": "Зургийн пиксел түвшний сегментаци хийх",
+    "technology": "U-Net, Semantic Segmentation",
+    "description": "Объект ба дэвсгэрийг пикселийн түвшинд ялгах загвар боловсруулна.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 17,
+    "area": "Computer Vision",
+    "title": "Чанар муутай зургийг сайжруулах алгоритмуудыг харьцуулах",
+    "technology": "OpenCV, CNN",
+    "description": "Сонгосон сайжруулалтын аргуудыг ижил өгөгдөл дээр харьцуулна.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 18,
+    "area": "Computer Vision",
+    "title": "Зургийн ирмэг, контурыг илрүүлэх",
+    "technology": "Canny, Contour Detection",
+    "description": "Ирмэг илрүүлэх аргуудын үр дүнг өөр өөр зураг дээр шинжилнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 19,
+    "area": "Computer Vision",
+    "title": "Объектын өнгө ба хэлбэрийн шинжийг шинжлэх",
+    "technology": "Color Space, Feature Extraction",
+    "description": "Өнгө, хэлбэрийн шинжээр объект тодорхойлох аргыг хэрэгжүүлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 20,
+    "area": "Computer Vision",
+    "title": "Зураг дахь төстэй объектуудыг бүлэглэх",
+    "technology": "CNN Features, K-Means",
+    "description": "Дүрсний онцлог шинж ашиглан төстэй объектуудыг кластерлана.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 21,
+    "area": "Motion Analysis & Tracking",
+    "title": "Камер ашиглан хүний байрлал, хөдөлгөөнийг тодорхойлох",
+    "technology": "MediaPipe Pose",
+    "description": "Хүний биеийн гол цэгүүдийг илрүүлж хөдөлгөөний мэдээлэл гаргана.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 22,
+    "area": "Motion Analysis & Tracking",
+    "title": "Гарын дохио зангааг таних",
+    "technology": "Hand Tracking, CNN",
+    "description": "Гарын байрлал, хөдөлгөөнийг ашиглан дохио зангаа ангилна.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 23,
+    "area": "Motion Analysis & Tracking",
+    "title": "Видеоноос хүний үйлдлийг ангилах",
+    "technology": "Pose Estimation, LSTM",
+    "description": "Хөдөлгөөний дараалалд тулгуурлан үйлдэл ангилах загвар туршина.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 24,
+    "area": "Motion Analysis & Tracking",
+    "title": "Хүний дохио зангаагаар компьютер удирдах",
+    "technology": "MediaPipe, Python",
+    "description": "Гарын дохиогоор компьютерийн энгийн үйлдэл удирдах прототип бүтээнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 25,
+    "area": "Computational Design & Algorithmic Art",
+    "title": "Зургаас string art автоматаар үүсгэх",
+    "technology": "OpenCV, Greedy Algorithm",
+    "description": "Зургийн мэдээллээс утасны дараалал тооцоолох алгоритм хэрэгжүүлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 26,
+    "area": "Computational Design & Algorithmic Art",
+    "title": "String art үүсгэх генетик алгоритм боловсруулах",
+    "technology": "GA, DEAP",
+    "description": "Генетик алгоритмаар утасны дараалал, дүрслэлийн чанарыг оновчилно.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 27,
+    "area": "Computational Design & Algorithmic Art",
+    "title": "String art-ийн утасны хэрэглээ ба дүрслэлийн чанарыг оновчлох",
+    "technology": "Multi-objective Optimization",
+    "description": "Материалын хэрэглээ болон дүрслэлийн чанарын олон зорилтот оновчлол судална.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 28,
+    "area": "Computational Design & Algorithmic Art",
+    "title": "Зураг дахь геометр хээ, чимэглэлийг илрүүлэх",
+    "technology": "Contour, Shape Detection",
+    "description": "Геометр хээний хэлбэр, давталтыг илрүүлэх арга боловсруулна.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 29,
+    "area": "Computational Design & Algorithmic Art",
+    "title": "Математик функцээр 2D геометр дүрс үүсгэх",
+    "technology": "Python, Parametric Design",
+    "description": "Параметр болон функцийн өөрчлөлтөөр 2D дүрслэл үүсгэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 30,
+    "area": "Computational Design & Algorithmic Art",
+    "title": "Параметр өөрчлөлтөөр 3D геометр загвар үүсгэх",
+    "technology": "Blender Python API",
+    "description": "Параметрт суурилсан 3D загвар үүсгэх систем хөгжүүлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 31,
+    "area": "Driver State Monitoring & Sensor Fusion",
+    "title": "Камер ашиглан жолоочийн нойрмог байдлын шинжийг илрүүлэх",
+    "technology": "Computer Vision, CNN",
+    "description": "Нүд, нүүрний хөдөлгөөний ажиглагдах шинжийг ашиглан нойрмоглох эрсдэлийн дохио илрүүлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 32,
+    "area": "Driver State Monitoring & Sensor Fusion",
+    "title": "Нүүр, нүдний хөдөлгөөнөөр анхаарлын шинжийг үнэлэх",
+    "technology": "MediaPipe, Face Mesh",
+    "description": "Нүүр болон нүдний хөдөлгөөний хэмжигдэхүүнийг боловсруулна.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 33,
+    "area": "Driver State Monitoring & Sensor Fusion",
+    "title": "Амьсгалын хийн мэдрэгчийн өгөгдөл ба хэмжилтийн найдвартай байдлыг судлах",
+    "technology": "Gas Sensor, IoT",
+    "description": "Мэдрэгчийн өгөгдөл, калибровк, алдааны эх үүсвэрийг судална. Зөвхөн нэг мэдрэгчээр жолоодох чадварын талаар дүгнэлт хийхгүй.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 34,
+    "area": "Driver State Monitoring & Sensor Fusion",
+    "title": "Орчны мэдрэгчээр жолоодлогын орчны нөхцөлийг үнэлэх",
+    "technology": "Environmental Sensors, ML",
+    "description": "Температур, гэрэлтүүлэг зэрэг орчны өгөгдлийг ангилж, хязгаарлалтыг тодорхойлно.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 35,
+    "area": "Driver State Monitoring & Sensor Fusion",
+    "title": "Олон мэдрэгчийн өгөгдлийг нэгтгэн жолоочийн төлөвийн шинжийг ангилах",
+    "technology": "Multimodal Sensor Fusion",
+    "description": "Олон эх үүсвэрийн өгөгдөл нэгтгэх аргыг судалж, аюулгүй туршилтын өгөгдөл дээр үнэлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 36,
+    "area": "Driver State Monitoring & Sensor Fusion",
+    "title": "Жолоочийн ажиглагдах төлөв ба тээврийн хэрэгслийн хөдөлгөөний өгөгдлөөр эрсдэлийн шинжийг үнэлэх",
+    "technology": "Sensor Fusion, Edge AI",
+    "description": "Хөдөлгөөний телеметр болон ажиглагдах шинжүүдийн уялдааг судална.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 37,
+    "area": "Computational Mathematical Design",
+    "title": "Математик функцээр геометр дүрс үүсгэх",
+    "technology": "Python, NumPy",
+    "description": "Функцийн параметр өөрчлөх замаар геометр дүрслэл үүсгэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 38,
+    "area": "Computational Mathematical Design",
+    "title": "Параметрт тэгшитгэлээр муруй ба гадаргуу үүсгэх",
+    "technology": "Parametric Equations",
+    "description": "Параметрт тэгшитгэл ашиглан 2D муруй, 3D гадаргуу байгуулна.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 39,
+    "area": "Computational Mathematical Design",
+    "title": "Mandelbrot, Julia олонлог ашиглан фрактал дүрслэл үүсгэх",
+    "technology": "Fractals, Python",
+    "description": "Фрактал геометрийн дүрслэл, параметрийн нөлөөг судална.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 40,
+    "area": "Computational Mathematical Design",
+    "title": "L-System ба рекурс ашиглан ургамал, модны бүтэц үүсгэх",
+    "technology": "L-System, Recursion",
+    "description": "Дүрэмд суурилсан рекурсив бүтэц үүсгэх програм бүтээнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 41,
+    "area": "Computational Mathematical Design",
+    "title": "Симметр ба хавтгай дүүргэлтэд суурилсан хээ үүсгэх",
+    "technology": "Symmetry, Tessellation",
+    "description": "Симметр, давталтын дүрмээр хээ үүсгэх аргыг хэрэгжүүлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 42,
+    "area": "Computational Mathematical Design",
+    "title": "Математик функцээс 3D гадаргуу үүсгэх",
+    "technology": "Python, 3D Plotting",
+    "description": "Функцийн утгуудаас 3D гадаргуу тооцоолж дүрслэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 43,
+    "area": "Computational Mathematical Design",
+    "title": "Математик функцээр хөдөлгөөнт дүрслэл үүсгэх",
+    "technology": "p5.js, Animation",
+    "description": "Цаг хугацаанаас хамаарах функц ашиглан хөдөлгөөнт дүрслэл үүсгэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 44,
+    "area": "Computational Mathematical Design",
+    "title": "Интерактив параметрт геометр дизайн боловсруулах",
+    "technology": "p5.js, Python",
+    "description": "Хэрэглэгч параметр өөрчлөхөд дүрслэл бодит цагт шинэчлэгдэх хэрэгсэл хийнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 45,
+    "area": "Computational Mathematical Design",
+    "title": "3D спираль ба мушгиа бүтэц үүсгэх",
+    "technology": "Parametric Modeling",
+    "description": "Математик параметрээр спираль болон мушгиа 3D бүтэц үүсгэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 46,
+    "area": "Computational Mathematical Design",
+    "title": "Олон математик функцийг хослуулан генератив дизайн үүсгэх",
+    "technology": "Generative Design",
+    "description": "Олон функцийн нийлбэр, үржвэр, хувиргалтаар шинэ дүрслэл үүсгэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 47,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Зураг шуугиан бууруулах алгоритмуудыг харьцуулах",
+    "technology": "Gaussian, Median, Bilateral",
+    "description": "Шуугиан бууруулах аргуудын чанар, хурдыг харьцуулна.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 48,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Зургийн контраст ба гэрэлтүүлгийг автоматаар сайжруулах",
+    "technology": "Histogram Equalization, CLAHE",
+    "description": "Гистограммд суурилсан сайжруулалтын аргуудыг туршина.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 49,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Ирмэг илрүүлэх аргуудыг харьцуулах",
+    "technology": "Sobel, Canny, Laplacian",
+    "description": "Ирмэг илрүүлэх операторуудын үр дүнг харьцуулна.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 50,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Өнгөний орон зайд суурилсан зураг боловсруулалт",
+    "technology": "RGB, HSV, LAB",
+    "description": "Өнгөний орон зайн хувиргалт ба хэрэглээг судална.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 51,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Геометр хувиргалт ба перспектив засвар хийх",
+    "technology": "Affine, Homography",
+    "description": "Зургийн геометр хувиргалт, перспектив засварын програм хийнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 52,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Зураг томруулах, багасгах интерполяцийн аргуудыг харьцуулах",
+    "technology": "Nearest, Bilinear, Bicubic, Lanczos",
+    "description": "Интерполяцийн аргуудын чанар, гүйцэтгэлийг үнэлнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 53,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "3D гэрэлтүүлэг ба сүүдрийн дүрслэл боловсруулах",
+    "technology": "OpenGL, Blender",
+    "description": "Гэрлийн эх үүсвэр, материал, сүүдрийн нөлөөг туршина.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 54,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Ray Tracing ба Rasterization аргыг харьцуулах",
+    "technology": "Computer Graphics",
+    "description": "Хоёр дүрслэлийн аргын чанар, хурд, хэрэглээний ялгааг судална.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 55,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Процедурын 3D текстур үүсгэх",
+    "technology": "Noise, Procedural Texture",
+    "description": "Noise функц ашиглан 3D материалын текстур үүсгэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 56,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "PBR материал, өнгө ба ойлтыг дүрслэх",
+    "technology": "PBR, Blender",
+    "description": "Физикт суурилсан материалын параметрүүд дүрслэлд хэрхэн нөлөөлөхийг судална.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 57,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Байгалийн үзэгдлийг particle system-ээр дүрслэх",
+    "technology": "Particle System",
+    "description": "Бороо, цас, тоос зэрэг үзэгдлийн энгийн симуляци бүтээнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 58,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "3D дүрслэлийн гүйцэтгэл ба чанарыг оновчлох",
+    "technology": "LOD, GPU",
+    "description": "LOD болон дүрслэлийн тохиргооны гүйцэтгэлд үзүүлэх нөлөөг хэмжинэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 59,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Зургаас өнгөний палитр автоматаар гаргах",
+    "technology": "K-Means, Color Quantization",
+    "description": "Зургийн гол өнгөнүүдийг кластерлан палитр үүсгэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 60,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Зургийг шугаман дүрслэл буюу line art болгох",
+    "technology": "Edge Detection, Image Processing",
+    "description": "Зургийг шугам, контурын дүрслэл болгон хувиргана.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 61,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Raster зургийг vector дүрслэлд хөрвүүлэх",
+    "technology": "SVG, Vectorization",
+    "description": "Пиксел зурагнаас SVG вектор дүрслэл үүсгэх аргыг судална.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 62,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Neural Style Transfer ашиглан зургийн хэв маяг өөрчлөх",
+    "technology": "Neural Style Transfer",
+    "description": "Агуулга ба хэв маягийг салгаж, нэгтгэх загварын ажиллагааг туршина.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 63,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "2D зургийг depth/parallax аргаар хөдөлгөөнтэй болгох",
+    "technology": "Depth Estimation, Parallax",
+    "description": "Гүний мэдээлэлд суурилан хөдөлгөөнт 2.5D дүрслэл үүсгэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  },
+  {
+    "id": 64,
+    "area": "Computer Graphics & Digital Image Processing",
+    "title": "Геометр дүрс ашиглан 2D визуал үүсгэх",
+    "technology": "Shape Grammar, SVG",
+    "description": "Дүрмийн дагуу энгийн геометр дүрсүүдийг нэгтгэн визуал үүсгэнэ.",
+    "level": "Бакалавр / Магистр",
+    "image": "",
+    "video": ""
+  }
+]
